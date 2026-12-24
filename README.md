@@ -14,6 +14,8 @@ in front of any MCP client, for you and for the people you invite.
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Stars](https://img.shields.io/github/stars/edouard-claude/meta-mcp?style=flat&logo=github&color=f5c518)](https://github.com/edouard-claude/meta-mcp/stargazers)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-edouard-claude-meta-mcp-9bd6e4d2/badge.svg)](https://www.tensorblock.co/mcp/servers/github-edouard-claude-meta-mcp-9bd6e4d2)
+
 </div>
 
 ---
